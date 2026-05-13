@@ -1,0 +1,30 @@
+@GamerTodo.Server_HostAddress = http://localhost:5254
+
+GET {{GamerTodo.Server_HostAddress}}/
+Accept: application/json
+
+###
+
+POST {{GamerTodo.Server_HostAddress}}/api/auth/login
+Content-Type: application/json
+Accept-Language: en
+
+{
+  "email": "nope@example.com",
+  "password": "wrong",
+  "clientId": "00000000-0000-0000-0000-000000000000"
+}
+
+###
+
+POST {{GamerTodo.Server_HostAddress}}/api/auth/login
+Content-Type: application/json
+Accept-Language: zh
+
+{
+  "email": "nope@example.com",
+  "password": "wrong",
+  "clientId": "00000000-0000-0000-0000-000000000000"
+}
+
+###
